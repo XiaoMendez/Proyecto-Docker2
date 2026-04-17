@@ -155,8 +155,4 @@ docker compose exec mongodb mongosh
 
 <div align="center">
 
-**⭐ Si este proyecto te fue útil, considera darle una estrella ⭐**
-
-Hecho con ❤️ y mucho ☕
-
 </div>
