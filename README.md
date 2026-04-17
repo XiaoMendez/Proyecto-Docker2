@@ -60,8 +60,8 @@ Antes de comenzar, asegúrate de tener instalado:
 ### 1️⃣ Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/Proyecto-Docker.git
-cd ProyectoDocker
+git clone https://github.com/XiaoMendez/Proyecto-Docker2.git
+cd Proyecto-Docker2
 ```
 
 ### 2️⃣ Ejecutar el proyecto
